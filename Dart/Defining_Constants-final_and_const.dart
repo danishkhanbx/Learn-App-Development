@@ -15,8 +15,8 @@ void main() {
   
 }
 
-/* Instance variable can be final but cannot be const.
- * If you want a Constant at Class level then make it static const. */
+/* Variable can be final but cannot be const in Class level.
+ * If you want a Constant in Class level then make it "static const". */
 
 class Circle {
   final color = 'Red';
