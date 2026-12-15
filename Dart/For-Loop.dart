@@ -13,5 +13,9 @@ void main() {
   for (String planet in planetList){
     print(planet);
   }
+
+  /* Definite - For loop : when you want to run only for defined number of times
+     InDefinite - While & Do While : when you want to run atleast once Do While else While
+  */
   
 }
