@@ -21,6 +21,8 @@ void main() {
   // If expr1 is non-null, returns its value; 
   // otherwise, evaluates and returns the value of expr2.
   String name = "Danish";
+  // var name;
+  // String name = null; // thrwos an error, as String cannot be assigned null or left empty
   String userName = name ?? "Guest User";
   print(userName);
   
